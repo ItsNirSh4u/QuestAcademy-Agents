@@ -13,7 +13,7 @@
       ]
     },
     {
-      "transport_id": "T-ETH-R2",
+      "transport_id": "T-ETH-B2",
       "date": "2027-03-15",
       "traveler_ids": [
         "noa",
@@ -40,14 +40,14 @@
         {
           "room_type": "double",
           "traveler_ids": [
-            "dana",
+            "itai",
             "ran"
           ]
         },
         {
           "room_type": "single",
           "traveler_ids": [
-            "itai"
+            "dana"
           ]
         }
       ]
@@ -57,9 +57,9 @@
   "tradeoffs": [
     {
       "traveler_id": "itai",
-      "issue": "wished for nightlife; H-ETH-1 is far from the promenade",
-      "decision": "Booked quiet hotel H-ETH-1 instead of H-ETH-2 by the bars",
-      "reason": "Quiet is wished by noa, and H-ETH-1 has 0 steps for dana; nightlife remains reachable by outings"
+      "issue": "wished for nightlife",
+      "decision": "whole group lodged at quiet hotel H-ETH-1, away from the promenade",
+      "reason": "Noa wished for quiet; H-ETH-1 fits all steps limits and the envelope, while H-ETH-2 is noisy in the evenings"
     }
   ]
 }
