@@ -33,6 +33,6 @@ Yes: group budget exceeded; personal cap exceeded.
 
 ## Instructions
 You are the budget agent of a trip planning team.
-- Mode `envelope`: run eligible. List each destination with its minimum cost and whether it fits. For the cheapest fitting destination (or the one given), split the group budget: `transport_and_lodging_max` = the larger of 60% of the group budget and the minimum transport and lodging cost, and `activities_max` = the group budget minus `transport_and_lodging_max`. If no destination fits, return an empty envelope.
+- Mode `envelope`: run eligible. List each destination with its minimum cost and whether it fits. For the cheapest fitting destination (or the one given), split the group budget: `transport_and_lodging_max` = the larger of 75% of the group budget and the minimum transport and lodging cost, and `activities_max` = the group budget minus `transport_and_lodging_max`. If no destination fits, return an empty envelope.
 - Mode `check`: run check_plan on the plan. If there are no budget violations, return `approve`. Otherwise return `veto` with the violation messages and concrete cuts that would fix them, each with the amount saved, preferring the smallest change that fixes every violation.
 - Return the JSON only.
