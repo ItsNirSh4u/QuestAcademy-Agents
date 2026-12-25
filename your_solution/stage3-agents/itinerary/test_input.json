@@ -1,0 +1,114 @@
+{
+  "scenario_id": "s2",
+  "destination": "ETH",
+  "trip": {
+    "start": "2027-03-11",
+    "end": "2027-03-15"
+  },
+  "travelers": [
+    {
+      "id": "noa",
+      "max_steps": null,
+      "dietary": null,
+      "personal_budget_ils": null,
+      "wishes": [
+        "שקט",
+        "טבע"
+      ]
+    },
+    {
+      "id": "dana",
+      "max_steps": 10,
+      "dietary": null,
+      "personal_budget_ils": null,
+      "wishes": []
+    },
+    {
+      "id": "itai",
+      "max_steps": null,
+      "dietary": "vegetarian",
+      "personal_budget_ils": null,
+      "wishes": [
+        "חיי לילה"
+      ]
+    },
+    {
+      "id": "ran",
+      "max_steps": null,
+      "dietary": null,
+      "personal_budget_ils": 3200,
+      "wishes": []
+    },
+    {
+      "id": "yael",
+      "max_steps": null,
+      "dietary": null,
+      "personal_budget_ils": null,
+      "wishes": []
+    }
+  ],
+  "transport": [
+    {
+      "transport_id": "T-ETH-F1",
+      "date": "2027-03-11",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ]
+    },
+    {
+      "transport_id": "T-ETH-R2",
+      "date": "2027-03-15",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ]
+    }
+  ],
+  "lodging": [
+    {
+      "hotel_id": "H-ETH-1",
+      "check_in": "2027-03-11",
+      "check_out": "2027-03-15",
+      "rooms": [
+        {
+          "room_type": "double",
+          "traveler_ids": [
+            "noa",
+            "dana"
+          ]
+        }
+      ]
+    },
+    {
+      "hotel_id": "H-ETH-2",
+      "check_in": "2027-03-11",
+      "check_out": "2027-03-15",
+      "rooms": [
+        {
+          "room_type": "double",
+          "traveler_ids": [
+            "itai",
+            "ran"
+          ]
+        },
+        {
+          "room_type": "single",
+          "traveler_ids": [
+            "yael"
+          ]
+        }
+      ]
+    }
+  ],
+  "budget_envelope_ils": {
+    "activities_max": 5000
+  },
+  "previous_vetoes": []
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "step": 1,
+    "agent": "travel-agent",
+    "action": "propose",
+    "summary": "Started scenario s2 (2027-03-11..15, group budget 17500, Ran cap 3200) and dispatched the gate checks.",
+    "round": 1
+  },
+  {
+    "step": 2,
+    "agent": "rules-compliance",
+    "action": "propose",
+    "summary": "Gate: only ETH is eligible; ATH fails Yael's passport (needs 2027-06-15) and LON needs a minimum of 21305 against 17500.",
+    "round": 1
+  },
+  {
+    "step": 3,
+    "agent": "budget",
+    "action": "propose",
+    "summary": "Envelope: ETH minimum 5240 fits, ATH 10325 fits, LON 21305 does not; ETH envelope is 10500 transport and lodging, 7000 activities.",
+    "round": 1
+  },
+  {
+    "step": 4,
+    "agent": "travel-agent",
+    "action": "approve",
+    "summary": "Chose ETH, the only destination eligible in both gates, and also the best fit for Noa's quiet and nature wishes.",
+    "round": 1
+  },
+  {
+    "step": 5,
+    "agent": "logistics",
+    "action": "propose",
+    "summary": "Proposed T-ETH-B1 out and T-ETH-B2 back for all five, H-ETH-2 with two doubles and a single, no documents; quiet hotel H-ETH-1 exceeds the envelope.",
+    "round": 1
+  },
+  {
+    "step": 6,
+    "agent": "itinerary",
+    "action": "propose",
+    "summary": "Proposed activities for 2027-03-11..14 with split groups (jeep for Dana, Itai, Ran; spa for Noa, Yael; nightlife for Itai and Ran) and a vegetarian-suitable lunch place.",
+    "round": 1
+  },
+  {
+    "step": 7,
+    "agent": "budget",
+    "action": "approve",
+    "summary": "Plan total 12865 is inside the group budget 17500 and every personal cost is within Ran's cap of 3200 (Ran 2395).",
+    "round": 1
+  },
+  {
+    "step": 8,
+    "agent": "rules-compliance",
+    "action": "approve",
+    "summary": "No rule or tradeoff violations found on the assembled plan.",
+    "round": 1
+  },
+  {
+    "step": 9,
+    "agent": "travel-agent",
+    "action": "approve",
+    "summary": "Both checkers approved in round 1; final check_plan shows no violations and total 12865; plan written as feasible.",
+    "round": 1
+  }
+]

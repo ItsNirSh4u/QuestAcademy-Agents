@@ -1,0 +1,25 @@
+{
+  "decision": "veto",
+  "computed_total": 17315,
+  "per_traveler": {
+    "noa": 3410,
+    "dana": 3410,
+    "itai": 3365,
+    "ran": 3255,
+    "yael": 3875
+  },
+  "violations": [
+    "budget: העלות האישית של רן (3255) חורגת מהתקרה שלו/ה (3200)"
+  ],
+  "proposed_cuts": [
+    {
+      "action": "remove_activity_for_traveler",
+      "reference_id": "A-ETH-07",
+      "traveler_ids": [
+        "ran"
+      ],
+      "date": "2027-03-13",
+      "saves_ils": 90
+    }
+  ]
+}

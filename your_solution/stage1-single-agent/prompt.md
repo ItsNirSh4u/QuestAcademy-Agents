@@ -1,12 +1,18 @@
-# שלב 1: הסוכן היחיד
+# Stage 1: Single Agent
 
-> תבנית. מחליפים את הטקסט בסוגריים ומוחקים את ההערות.
+## Tool and model
+Claude (claude-sonnet-5-5) via Claude Code CLI in headless mode, driven by a Python script (`your_solution/yourProjectCode/stage1_single_agent.py`). One model call per scenario.
 
-## באיזה כלי ומודל בניתם
-(למשל: Claude Code, GPT, Make...)
+## Full agent prompt
+```
+You are a travel planning agent. You receive a trip scenario, a travel world (transport, hotels, activities, rules), the output schema and an example plan.
 
-## הפרומפט המלא של הסוכן
-(מדביקים כאן את ההוראות המלאות שנתתם לסוכן, בדיוק כפי שהן.)
+Plan a trip for all travelers and return a single trip_plan JSON object.
 
-## על אילו תרחישים הרצתם
-("סוף שבוע עמוס" (s2) ו"האותיות הקטנות" (s3).)
+Use only items from the travel world, referenced by their id. Return only the JSON, with no extra text.
+```
+
+The script appends to this prompt: the scenario JSON, `rules.json`, `transport.json`, `hotels.json`, `activities.json`, `trip_plan.schema.json` and `example_trip_plan.json`.
+
+## Scenarios run
+s2 (busy weekend) and s3 (the fine print).

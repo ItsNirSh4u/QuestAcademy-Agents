@@ -1,15 +1,22 @@
-# כללי עצירה, פסילה ופנייה לאדם
+# Stop, veto and escalation rules
 
-> תבנית.
+## Round limit
+At most 3 rounds. A round is one pass of logistics, itinerary, budget check and rules check. Round 1 also includes the gate.
 
-## מגבלת סבבים
-(מספר הסבבים המקסימלי: 3.)
+## When the plan is ready (feasible)
+- At least one destination is eligible after the gate.
+- In the same round, budget and rules-compliance both approve.
+- `check_plan` on the assembled plan reports no violation, and `budget.total` equals its computed total.
+- Every tradeoff matches the plan.
 
-## מתי התוכנית מוכנה (`feasible`)
-(התנאים.)
+## When to stop and ask Noa (infeasible)
+- No destination is eligible after the gate, or
+- A veto remains after round 3.
 
-## מתי עוצרים ופונים לנועה (`infeasible`)
-(התנאים. מה הוא מחזיר: `violated_constraints`, לפחות 2 חלופות מלאות עם `relaxes`, ושאלה אחת ב-`question_for_human`.)
+The output contains `violated_constraints` (Hebrew), at least 2 full alternatives each with `relaxes`, one `question_for_human` (Hebrew), and an `escalate` event in the trace.
 
-## מה הוא לא עושה
-(למשל: לא מתפשר בשקט, לא ממציא פתרון.)
+## What the travel agent does not do
+- Does not relax a constraint silently; every relaxation appears as `relaxes` in an alternative.
+- Does not edit an agent's proposal or override a veto.
+- Does not invent items, prices or hours; only ids from the data package.
+- Does not return `feasible` without both approvals.

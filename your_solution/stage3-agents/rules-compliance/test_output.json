@@ -1,0 +1,45 @@
+{
+  "decision": "veto",
+  "violations": [
+    {
+      "rule": "activity_hours",
+      "detail": "A-ETH-06 (מסעדה צמחונית \"הפרדס\") is closed on Saturday (2027-03-13), but the plan schedules it 13:00-14:30 that day.",
+      "owner": "itinerary"
+    },
+    {
+      "rule": "activity_hours",
+      "detail": "A-ETH-03 is open 09:00-16:00 on Sunday, but the plan schedules it 15:00-17:00 on 2027-03-14.",
+      "owner": "itinerary"
+    },
+    {
+      "rule": "steps",
+      "detail": "Dana's max is 10 steps, but A-ETH-03 has 40 steps and the plan includes Dana (2027-03-14, 15:00-17:00).",
+      "owner": "itinerary"
+    },
+    {
+      "rule": "tradeoff",
+      "detail": "Dana's tradeoff says there is no underwater observatory (40 steps) and that all chosen items have up to 8 steps. The plan has Dana at A-ETH-03 (40 steps) on 2027-03-14.",
+      "owner": "itinerary"
+    },
+    {
+      "rule": "tradeoff",
+      "detail": "Ran's tradeoff says Ran does not take part in nightlife. The plan has Ran at A-ETH-07 (20:30-23:30) on 2027-03-11. The first tradeoff also says only Itai goes out and the rest return to sleep, which the same item contradicts.",
+      "owner": "itinerary"
+    },
+    {
+      "rule": "tradeoff",
+      "detail": "Ran's tradeoff gives a personal cost of about 2,865 ILS, but check_plan computes 2,955 ILS for ran.",
+      "owner": "itinerary"
+    },
+    {
+      "rule": "tradeoff",
+      "detail": "Itai's tradeoff says all group meals are at the vegetarian \"הפרדס\" (A-ETH-06). The last tradeoff says restaurants are closed on Saturday. The plan schedules A-ETH-06 on Saturday 2027-03-13, when it is closed.",
+      "owner": "itinerary"
+    },
+    {
+      "rule": "tradeoff",
+      "detail": "The Saturday tradeoff says \"טסים בחמישי\" (fly on Thursday). The plan's outbound transport on 2027-03-11 is T-ETH-B1, a bus, which Ran's tradeoff also states.",
+      "owner": "logistics"
+    }
+  ]
+}

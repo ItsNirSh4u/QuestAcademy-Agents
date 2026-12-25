@@ -1,0 +1,223 @@
+{
+  "scenario_id": "s2",
+  "status": "feasible",
+  "destination": "ETH",
+  "transport": [
+    {
+      "transport_id": "T-ETH-B1",
+      "date": "2027-03-11",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ]
+    },
+    {
+      "transport_id": "T-ETH-B2",
+      "date": "2027-03-15",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ]
+    }
+  ],
+  "lodging": [
+    {
+      "hotel_id": "H-ETH-2",
+      "check_in": "2027-03-11",
+      "check_out": "2027-03-15",
+      "rooms": [
+        {
+          "room_type": "double",
+          "traveler_ids": [
+            "noa",
+            "dana"
+          ]
+        },
+        {
+          "room_type": "double",
+          "traveler_ids": [
+            "itai",
+            "ran"
+          ]
+        },
+        {
+          "room_type": "single",
+          "traveler_ids": [
+            "yael"
+          ]
+        }
+      ]
+    }
+  ],
+  "days": [
+    {
+      "date": "2027-03-11",
+      "items": [
+        {
+          "activity_id": "A-ETH-04",
+          "start": "17:00",
+          "end": "19:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-07",
+          "start": "20:30",
+          "end": "23:30",
+          "traveler_ids": [
+            "itai"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-12",
+      "items": [
+        {
+          "activity_id": "A-ETH-02",
+          "start": "08:00",
+          "end": "13:00",
+          "traveler_ids": [
+            "dana",
+            "itai",
+            "ran"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-08",
+          "start": "10:00",
+          "end": "12:00",
+          "traveler_ids": [
+            "noa",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-06",
+          "start": "13:00",
+          "end": "14:30",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-13",
+      "items": [
+        {
+          "activity_id": "A-ETH-01",
+          "start": "09:00",
+          "end": "12:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-07",
+          "start": "20:30",
+          "end": "23:30",
+          "traveler_ids": [
+            "itai",
+            "ran"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-14",
+      "items": [
+        {
+          "activity_id": "A-ETH-08",
+          "start": "10:00",
+          "end": "12:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-06",
+          "start": "12:30",
+          "end": "14:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-10",
+          "start": "21:00",
+          "end": "23:30",
+          "traveler_ids": [
+            "itai"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-15",
+      "items": []
+    }
+  ],
+  "documents": [],
+  "tradeoffs": [
+    {
+      "traveler_id": "noa",
+      "issue": "Wish for quiet not met: H-ETH-1 (quiet) with 2 doubles and 1 single costs 9600 for 4 nights; with bus transport of 1200 the total 10800 exceeds the 10500 envelope",
+      "decision": "Whole group stays at H-ETH-2 (not quiet), noisy in the evenings",
+      "reason": "Quiet hotel does not fit the transport and lodging envelope of 10500; H-ETH-2 costs 7600 and fits the steps limit of Dana (4 steps)"
+    },
+    {
+      "traveler_id": "noa",
+      "issue": "Wish for quiet: the shared lunches at A-ETH-06 on 2027-03-12 and 2027-03-14 are at a restaurant that is not marked quiet.",
+      "decision": "Noa joins both lunches with the group.",
+      "reason": "Meals exist only as food activities and A-ETH-06 is the only restaurant open on those days that suits Itai, who is vegetarian. Noa's other activities (A-ETH-04, A-ETH-08, A-ETH-01) are quiet."
+    },
+    {
+      "traveler_id": "noa",
+      "issue": "Wish for nature: Noa attends only A-ETH-01 (snorkeling) and not the jeep tour A-ETH-02.",
+      "decision": "Noa takes the spa A-ETH-08 on 2027-03-12 instead of the jeep tour.",
+      "reason": "A-ETH-02 is not quiet, which conflicts with Noa's wish for quiet."
+    },
+    {
+      "traveler_id": "itai",
+      "issue": "Wish for nightlife: nightlife is scheduled only on 2027-03-11, 2027-03-13 and 2027-03-14, and none on 2027-03-12.",
+      "decision": "Itai attends A-ETH-07 on 2027-03-11 and 2027-03-13 and A-ETH-10 on 2027-03-14.",
+      "reason": "The jeep tour A-ETH-02 starts at 08:00 on 2027-03-12, so that evening is left free for Itai to rest."
+    }
+  ],
+  "budget": {
+    "total": 12865,
+    "by_category": {
+      "transport": 1200,
+      "lodging": 7600,
+      "activities": 4065,
+      "documents": 0,
+      "local_transport": 0
+    }
+  }
+}
