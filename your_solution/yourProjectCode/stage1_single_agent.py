@@ -1,4 +1,5 @@
 import json, subprocess, sys
+from llm_env import model_env
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
@@ -41,7 +42,7 @@ def run(scenario_id, out):
     res = subprocess.run(
         ["claude", "-p", "--model", MODEL, "--tools", ""],
         input=build_prompt(scenario_id), capture_output=True, text=True,
-        encoding="utf-8", shell=(sys.platform == "win32"),
+        encoding="utf-8", shell=(sys.platform == "win32"), env=model_env(),
     )
     (out / f"raw_{scenario_id}.txt").write_text(res.stdout, encoding="utf-8")
     if res.returncode:

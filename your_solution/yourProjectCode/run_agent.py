@@ -1,4 +1,5 @@
 import json, subprocess, sys
+from llm_env import model_env
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
@@ -23,7 +24,7 @@ def run(name):
     res = subprocess.run(
         ["claude", "-p", "--model", MODEL, "--tools", "Bash", "--allowedTools", "Bash"],
         input=prompt, capture_output=True, text=True, encoding="utf-8",
-        cwd=REPO, shell=(sys.platform == "win32"),
+        cwd=REPO, shell=(sys.platform == "win32"), env=model_env(),
     )
     (folder / "raw_output.txt").write_text(res.stdout, encoding="utf-8")
     if res.returncode:

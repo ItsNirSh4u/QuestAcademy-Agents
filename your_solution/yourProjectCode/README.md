@@ -7,3 +7,4 @@ Run from the repository root:
 - Stage 3 single agent test: `python your_solution/yourProjectCode/run_agent.py <logistics|itinerary|budget|rules-compliance>`
 - Travel agent, all scenarios (one orchestrator session per scenario, which starts the other agents itself): `python your_solution/yourProjectCode/run_travel_agent.py` (or one scenario: `... run_travel_agent.py s2`). Outputs go to `your_solution/outputs/`; check with `python instructions_and_data/selfValidationTool/validate.py`.
 - Tools: `tools/check_plan.py`, `tools/eligible.py`, `tools/world_view.py`
+- Authentication: if `ANTHROPIC_API_KEY` is set (environment or a local `.env`), the `claude` CLI bills that key; if it is missing or empty, it uses the logged-in Claude subscription.
